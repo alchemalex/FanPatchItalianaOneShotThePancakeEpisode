@@ -11,7 +11,7 @@ Fortunatamente, il gioco è molto breve e mi sono esercitato tantissimo soprattu
 COME APPLICARE LA PATCH:
 1. Scaricate lo zip e estraetelo.
 2. Copiate la cartella "Languages" e incollatela in D:\SteamLibrary\steamapps\common\OneShot The Pancake Episode
-3. Vi chiederà di copiare e sostituire, accettate
+3. Vi chiederà di incollare e sostituire, accettate
 4. Aprite il gioco, andate nelle Impostazioni e cambiate lingua in "it"
 5. Tutto fatto! Godetevi il gioco adesso. (e la mia traduzione!)
 
